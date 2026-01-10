@@ -13,6 +13,9 @@ The project won **1st place out of 50+ teams** at the **UWaterloo PM Club Hackat
 
 ---
 
+## 🎥 Demo video
+https://github.com/user-attachments/assets/7973693b-1cef-4eb5-8786-f53a383e496c
+
 ## What does BillBuddy do?
 
 BillBuddy enables users to:
@@ -82,7 +85,3 @@ Automated Negotiation Email
 - Explicit user consent required for all financial data
 - Architecture aligned with Open Banking principles
 - No scraping of financial institutions
-
-
-## 🎥 Demo video
-https://youtu.be/F01zsonhnWk
