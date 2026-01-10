@@ -85,4 +85,4 @@ Automated Negotiation Email
 
 
 ## 🎥 Demo video
-https://github.com/JinayD1/BillBuddy/billbuddydemo.mov
+https://github.com/JinayD1/billbuddy/billbuddydemo.mov
